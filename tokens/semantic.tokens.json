@@ -1,0 +1,579 @@
+{
+  "$description": "DEVELOPER-OWNED. Maps brand colours onto the shadcn/ui CSS variables every NAIG app uses. Light theme, and the default for anything the dark file does not override. CSS variable name = token path without the leading \"color\", joined with \"-\".",
+  "color": {
+    "$type": "color",
+    "background": {
+      "$description": "Page background.",
+      "$value": "{brand.color.paper}"
+    },
+    "foreground": {
+      "$description": "Default text.",
+      "$value": "{brand.color.ink}"
+    },
+    "card": {
+      "$value": "{brand.color.white}"
+    },
+    "card-foreground": {
+      "$value": "{brand.color.ink}"
+    },
+    "popover": {
+      "$value": "{brand.color.white}"
+    },
+    "popover-foreground": {
+      "$value": "{brand.color.ink}"
+    },
+    "primary": {
+      "$description": "Primary buttons, links, active states.",
+      "$value": "{brand.color.navy}"
+    },
+    "primary-foreground": {
+      "$value": "{brand.color.white}"
+    },
+    "secondary": {
+      "$description": "Secondary (brand red) buttons and highlights.",
+      "$value": "{brand.color.red}"
+    },
+    "secondary-foreground": {
+      "$value": "{brand.color.white}"
+    },
+    "muted": {
+      "$value": "{brand.color.stone-100}"
+    },
+    "muted-foreground": {
+      "$description": "Secondary text. AA on background, card and muted.",
+      "$value": "{brand.color.slate}"
+    },
+    "accent": {
+      "$description": "Hover and focus background for menu items, select options and similar (Radix). Kept neutral on purpose: the public site used red here, which makes every menu hover look like a call to action.",
+      "$value": "{brand.color.stone-100}"
+    },
+    "accent-foreground": {
+      "$value": "{brand.color.ink}"
+    },
+    "destructive": {
+      "$description": "Errors and destructive actions (public-site value).",
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [352, 90, 42]
+      }
+    },
+    "destructive-foreground": {
+      "$value": "{brand.color.white}"
+    },
+    "border": {
+      "$value": "{brand.color.stone-200}"
+    },
+    "input": {
+      "$value": "{brand.color.stone-200}"
+    },
+    "ring": {
+      "$description": "Focus indicator. Needs 3:1 on every surface.",
+      "$value": "{brand.color.navy}"
+    },
+    "chart-1": {
+      "$value": "{brand.color.navy}"
+    },
+    "chart-2": {
+      "$value": "{brand.color.red}"
+    },
+    "chart-3": {
+      "$value": "{brand.color.navy-light}"
+    },
+    "chart-4": {
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [35, 90, 55]
+      }
+    },
+    "chart-5": {
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [215, 15, 45]
+      }
+    },
+    "chart-series-1": {
+      "$description": "Radix Colors blue 9 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0, 0.5647, 1],
+        "hex": "#0090ff"
+      }
+    },
+    "chart-series-2": {
+      "$description": "Radix Colors red 9 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.898, 0.2824, 0.302],
+        "hex": "#e5484d"
+      }
+    },
+    "chart-series-3": {
+      "$description": "Radix Colors amber 9 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [1, 0.7725, 0.2392],
+        "hex": "#ffc53d"
+      }
+    },
+    "chart-series-4": {
+      "$description": "Radix Colors grass 9 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.2745, 0.6549, 0.3451],
+        "hex": "#46a758"
+      }
+    },
+    "chart-series-5": {
+      "$description": "Radix Colors slate 9 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.5451, 0.5529, 0.5961],
+        "hex": "#8b8d98"
+      }
+    },
+    "chart-line-3": {
+      "$description": "Line strokes need 3:1 on the card (WCAG 1.4.11); amber 9 is too light, so lines use Radix amber 11.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.6706, 0.3922, 0],
+        "hex": "#ab6400"
+      }
+    },
+    "sidebar": {
+      "$description": "Navy sidebar, as in the public site admin.",
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [213, 80, 15]
+      }
+    },
+    "sidebar-foreground": {
+      "$value": "{brand.color.sand-light}"
+    },
+    "sidebar-primary": {
+      "$value": "{brand.color.red}"
+    },
+    "sidebar-primary-foreground": {
+      "$value": "{brand.color.white}"
+    },
+    "sidebar-accent": {
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [213, 70, 28]
+      }
+    },
+    "sidebar-accent-foreground": {
+      "$value": "{brand.color.sand-light}"
+    },
+    "sidebar-border": {
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [213, 60, 24]
+      }
+    },
+    "sidebar-ring": {
+      "$description": "Pale sand, not red: red on the navy sidebar is under 3:1, so the focus ring disappears.",
+      "$value": "{brand.color.sand-light}"
+    },
+    "naig-blue": {
+      "$value": "{brand.color.navy}"
+    },
+    "naig-blue-light": {
+      "$value": "{brand.color.navy-light}"
+    },
+    "naig-blue-dark": {
+      "$value": "{brand.color.navy-dark}"
+    },
+    "naig-red": {
+      "$value": "{brand.color.red}"
+    },
+    "naig-red-light": {
+      "$value": "{brand.color.red-light}"
+    },
+    "naig-red-dark": {
+      "$value": "{brand.color.red-dark}"
+    },
+    "naig-sand": {
+      "$value": "{brand.color.sand}"
+    },
+    "naig-red-onprimary": {
+      "$description": "Brand red lifted so it reads on navy (footers, hero bands): AA on navy and on the dark background.",
+      "$value": {
+        "colorSpace": "hsl",
+        "components": [352, 85, 78]
+      }
+    },
+    "status-neutral-bg": {
+      "$description": "Radix Colors slate 3 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9412, 0.9412, 0.9529],
+        "hex": "#f0f0f3"
+      }
+    },
+    "status-neutral-border": {
+      "$description": "Radix Colors slate 6 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.851, 0.851, 0.8784],
+        "hex": "#d9d9e0"
+      }
+    },
+    "status-neutral-text": {
+      "$description": "Radix Colors slate 11 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.3765, 0.3922, 0.4235],
+        "hex": "#60646c"
+      }
+    },
+    "status-info-bg": {
+      "$description": "Radix Colors blue 3 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.902, 0.9569, 0.9961],
+        "hex": "#e6f4fe"
+      }
+    },
+    "status-info-border": {
+      "$description": "Radix Colors blue 6 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.6745, 0.8471, 0.9882],
+        "hex": "#acd8fc"
+      }
+    },
+    "status-info-text": {
+      "$description": "Radix Colors blue 12 (MIT). Step 11 on step 3 is only 4.25:1, under AA.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.0667, 0.1961, 0.3922],
+        "hex": "#113264"
+      }
+    },
+    "status-warning-bg": {
+      "$description": "Radix Colors amber 3 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [1, 0.9686, 0.7608],
+        "hex": "#fff7c2"
+      }
+    },
+    "status-warning-border": {
+      "$description": "Radix Colors amber 6 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9529, 0.8392, 0.451],
+        "hex": "#f3d673"
+      }
+    },
+    "status-warning-text": {
+      "$description": "Radix Colors amber 12 (MIT). Step 11 on step 3 is only 4.24:1, under AA.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.3098, 0.2039, 0.1333],
+        "hex": "#4f3422"
+      }
+    },
+    "status-success-bg": {
+      "$description": "Radix Colors grass 3 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9137, 0.9647, 0.9137],
+        "hex": "#e9f6e9"
+      }
+    },
+    "status-success-border": {
+      "$description": "Radix Colors grass 6 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.698, 0.8667, 0.7098],
+        "hex": "#b2ddb5"
+      }
+    },
+    "status-success-text": {
+      "$description": "Radix Colors grass 11 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.1647, 0.4941, 0.2314],
+        "hex": "#2a7e3b"
+      }
+    },
+    "status-danger-bg": {
+      "$description": "Radix Colors red 3 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9961, 0.9216, 0.9255],
+        "hex": "#feebec"
+      }
+    },
+    "status-danger-border": {
+      "$description": "Radix Colors red 6 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.9922, 0.7412, 0.7451],
+        "hex": "#fdbdbe"
+      }
+    },
+    "status-danger-text": {
+      "$description": "Radix Colors red 11 (MIT).",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.8078, 0.1725, 0.1922],
+        "hex": "#ce2c31"
+      }
+    }
+  },
+  "gradient": {
+    "$type": "gradient",
+    "hero": {
+      "$description": "Hero bands and banners.",
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 85, 11]
+          },
+          "position": 0
+        },
+        {
+          "color": "{brand.color.navy}",
+          "position": 0.55
+        },
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 65, 32]
+          },
+          "position": 1
+        }
+      ],
+      "$extensions": {
+        "com.naismailigames.brand": {
+          "angle": "140deg"
+        }
+      }
+    },
+    "red": {
+      "$description": "Red call-to-action panels and gradient text.",
+      "$value": [
+        {
+          "color": "{brand.color.red-dark}",
+          "position": 0
+        },
+        {
+          "color": "{brand.color.red}",
+          "position": 0.6
+        },
+        {
+          "color": "{brand.color.red-light}",
+          "position": 1
+        }
+      ],
+      "$extensions": {
+        "com.naismailigames.brand": {
+          "angle": "135deg"
+        }
+      }
+    },
+    "card": {
+      "$description": "Subtle card fill.",
+      "$value": [
+        {
+          "color": "{brand.color.white}",
+          "position": 0
+        },
+        {
+          "color": "{brand.color.paper}",
+          "position": 1
+        }
+      ],
+      "$extensions": {
+        "com.naismailigames.brand": {
+          "angle": "180deg"
+        }
+      }
+    },
+    "veil": {
+      "$description": "Dark veil over hero photos and video so white text stays readable.",
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 85, 8],
+            "alpha": 0.58
+          },
+          "position": 0
+        },
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 85, 8],
+            "alpha": 0.52
+          },
+          "position": 0.42
+        },
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 85, 6],
+            "alpha": 0.84
+          },
+          "position": 1
+        }
+      ],
+      "$extensions": {
+        "com.naismailigames.brand": {
+          "angle": "180deg"
+        }
+      }
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "card": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 81, 15],
+            "alpha": 0.04
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 81, 15],
+            "alpha": 0.12
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 8,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 24,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -12,
+            "unit": "px"
+          }
+        }
+      ]
+    },
+    "card-hover": {
+      "$value": [
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 81, 15],
+            "alpha": 0.06
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 4,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        {
+          "color": {
+            "colorSpace": "hsl",
+            "components": [213, 81, 15],
+            "alpha": 0.22
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 24,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 48,
+            "unit": "px"
+          },
+          "spread": {
+            "value": -20,
+            "unit": "px"
+          }
+        }
+      ]
+    },
+    "red": {
+      "$value": {
+        "color": {
+          "colorSpace": "hsl",
+          "components": [352, 95, 44],
+          "alpha": 0.55
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 10,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 30,
+          "unit": "px"
+        },
+        "spread": {
+          "value": -12,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "ease": {
+    "brand": {
+      "$type": "cubicBezier",
+      "$value": [0.22, 1, 0.36, 1],
+      "$description": "Brand easing for transitions."
+    }
+  },
+  "naig-font": {
+    "$type": "fontFamily",
+    "heading": {
+      "$value": "{brand.font.heading}"
+    },
+    "body": {
+      "$value": "{brand.font.body}"
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "$value": "{brand.radius}"
+  }
+}

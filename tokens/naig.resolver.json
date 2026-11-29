@@ -1,0 +1,48 @@
+{
+  "name": "NAIG brand",
+  "version": "2025.10",
+  "description": "DEVELOPER-OWNED. Combines the marketing brand file with the semantic mappings, plus a light/dark theme switch.",
+  "sets": {
+    "brand": {
+      "description": "Marketing-owned brand primitives.",
+      "sources": [
+        {
+          "$ref": "./brand.tokens.json"
+        }
+      ]
+    },
+    "semantic": {
+      "description": "Developer-owned mappings to the app CSS variables (light values).",
+      "sources": [
+        {
+          "$ref": "./semantic.tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "theme": {
+      "description": "Light or dark UI theme.",
+      "contexts": {
+        "light": [],
+        "dark": [
+          {
+            "$ref": "./semantic.dark.tokens.json"
+          }
+        ]
+      },
+      "default": "light"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/brand"
+    },
+    {
+      "$ref": "#/sets/semantic"
+    },
+    {
+      "$ref": "#/modifiers/theme"
+    }
+  ]
+}

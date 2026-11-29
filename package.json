@@ -1,0 +1,65 @@
+{
+  "name": "@akysbusa/naig-brand",
+  "version": "0.1.0",
+  "description": "NAIG 2027 brand: design tokens (W3C DTCG), CSS variables for Tailwind v4 and v3, email colours, logo and favicon.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKYSBUSA/naig-brand.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "tokens",
+    "BRAND.md",
+    "README.md"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./tokens.css": "./dist/tokens.css",
+    "./theme.css": "./dist/theme.css",
+    "./fonts.css": "./dist/fonts.css",
+    "./tokens-v3.css": "./dist/tokens-v3.css",
+    "./tailwind-preset": "./dist/tailwind-preset.cjs",
+    "./tailwind-preset.cjs": "./dist/tailwind-preset.cjs",
+    "./email": {
+      "types": "./dist/email.d.ts",
+      "default": "./dist/email.js"
+    },
+    "./email.json": "./dist/email.json",
+    "./email.ts": "./dist/email.ts",
+    "./tokens.json": "./dist/tokens.json",
+    "./assets/*": "./assets/*",
+    "./tokens/*": "./tokens/*",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tz build",
+    "check": "npm run build && node scripts/check.mjs && npm run check:hex",
+    "check:hex": "node scripts/sync-hex.mjs --check",
+    "check:contrast": "node scripts/check.mjs",
+    "sync-hex": "node scripts/sync-hex.mjs",
+    "lint": "tz check",
+    "test": "npm run check",
+    "preview": "npm run build && node scripts/serve-preview.mjs",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@terrazzo/cli": "^2.11.0"
+  }
+}

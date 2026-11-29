@@ -1,0 +1,14 @@
+# Who must review changes. Placeholders: replace before enabling branch protection.
+#   @AKYSBUSA/naig-brand-marketing  -> the marketing brand owner(s) (TODO: create the team or use a login)
+#   @AKYSBUSA/naig-developers       -> developers (TODO: create the team or use a login)
+#
+# GitHub needs one approval from a code owner of each changed file. To require BOTH a marketing
+# owner and a developer on brand files, also set the branch rule to 2 required approvals.
+
+# Default: developers own everything (build, semantic mappings, checks, workflows).
+*                           @AKYSBUSA/naig-developers
+
+# Marketing-owned brand: marketing and developers review.
+/tokens/brand.tokens.json   @AKYSBUSA/naig-brand-marketing @AKYSBUSA/naig-developers
+/assets/                    @AKYSBUSA/naig-brand-marketing @AKYSBUSA/naig-developers
+/BRAND.md                   @AKYSBUSA/naig-brand-marketing @AKYSBUSA/naig-developers

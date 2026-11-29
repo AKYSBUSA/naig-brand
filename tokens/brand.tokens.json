@@ -1,0 +1,139 @@
+{
+  "$description": "NAIG 2027 brand. MARKETING-OWNED: the named colours, fonts and corner radius. Baseline is the public site (naismailigames.com) as of 2026-11-28. To change a colour, edit its hex; see BRAND.md.",
+  "brand": {
+    "color": {
+      "$type": "color",
+      "navy": {
+        "$description": "Deep Navy. Main brand colour: buttons, links, headings, focus rings.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0392, 0.1922, 0.3804],
+          "hex": "#0A3161"
+        }
+      },
+      "navy-light": {
+        "$description": "Lighter navy for gradients and secondary charts.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.102, 0.3176, 0.5765],
+          "hex": "#1A5193"
+        }
+      },
+      "navy-dark": {
+        "$description": "Darkest navy: email headers, deep backgrounds, text on light navy.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.0196, 0.1176, 0.2392],
+          "hex": "#051E3D"
+        }
+      },
+      "red": {
+        "$description": "NAIG Red. Accent and call-to-action colour.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.8471, 0.0235, 0.1294],
+          "hex": "#D80621"
+        }
+      },
+      "red-light": {
+        "$description": "Lighter red for gradients and the 2027 wordmark.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.9333, 0.1686, 0.2706],
+          "hex": "#EE2B45"
+        }
+      },
+      "red-dark": {
+        "$description": "Darker red for gradients and pressed states.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.6157, 0.0275, 0.1059],
+          "hex": "#9D071B"
+        }
+      },
+      "sand": {
+        "$description": "Sand. Warm supporting colour for panels and highlights.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.949, 0.902, 0.8235],
+          "hex": "#F2E6D2"
+        }
+      },
+      "sand-light": {
+        "$description": "Pale sand: text on navy surfaces.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.9725, 0.949, 0.9059],
+          "hex": "#F8F2E7"
+        }
+      },
+      "ink": {
+        "$description": "Body text colour.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.1059, 0.149, 0.2157],
+          "hex": "#1B2637"
+        }
+      },
+      "slate": {
+        "$description": "Secondary (muted) text colour.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.2549, 0.3098, 0.3843],
+          "hex": "#414F62"
+        }
+      },
+      "paper": {
+        "$description": "Page background: a warm off-white.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.9843, 0.9804, 0.9765],
+          "hex": "#FBFAF9"
+        }
+      },
+      "stone-100": {
+        "$description": "Subtle warm grey for quiet panels and hover backgrounds.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.949, 0.9412, 0.9333],
+          "hex": "#F2F0EE"
+        }
+      },
+      "stone-200": {
+        "$description": "Warm grey for borders and dividers.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [0.902, 0.8902, 0.8784],
+          "hex": "#E6E3E0"
+        }
+      },
+      "white": {
+        "$description": "White: cards and text on navy or red.",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [1, 1, 1],
+          "hex": "#FFFFFF"
+        }
+      }
+    },
+    "font": {
+      "$type": "fontFamily",
+      "heading": {
+        "$description": "Headings and display text (Google Fonts).",
+        "$value": ["Sora", "ui-sans-serif", "system-ui", "sans-serif"]
+      },
+      "body": {
+        "$description": "Body text and UI (Google Fonts).",
+        "$value": ["Manrope", "ui-sans-serif", "system-ui", "sans-serif"]
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$description": "Base corner radius for cards, buttons and inputs. Smaller and larger radii are worked out from it.",
+      "$value": {
+        "value": 1,
+        "unit": "rem"
+      }
+    }
+  }
+}
