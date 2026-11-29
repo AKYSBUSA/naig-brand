@@ -26,7 +26,7 @@ const OTHER = ['chart-series-1', 'chart-series-2', 'chart-series-3', 'chart-seri
 const REQUIRED = [...SHADCN, ...SIDEBAR, ...STATUS, ...BRAND, ...OTHER];
 const THEMED = [...SHADCN, ...SIDEBAR, ...STATUS]; // must have a dark value (explicit or inherited)
 
-for (const f of ['tokens.css', 'theme.css', 'fonts.css', 'tokens-v3.css', 'tailwind-preset.cjs', 'email.json', 'email.ts', 'email.js', 'email.d.ts', 'index.js', 'index.d.ts', 'tokens.json', 'preview.html']) {
+for (const f of ['tokens.css', 'theme.css', 'fonts.css', 'tokens-v3.css', 'tailwind-preset.cjs', 'email.json', 'email.ts', 'email.js', 'email.d.ts', 'index.js', 'index.d.ts', 'tokens.json', 'site/index.html', 'site/tokens.css', 'site/assets/logo-mark.png']) {
   if (!existsSync(new URL(f, dist))) errors.push(`dist/${f} missing (did the build run?)`);
 }
 if (errors.length) fail();
@@ -71,7 +71,7 @@ const table = [
   ...rows.map((r) => `| ${r.theme} | ${r.note} | \`--${r.fg}\` on \`--${r.bg}\` | ${r.ratio.toFixed(2)}:1 | ${r.level === 'info' ? 'info' : `${r.min}:1`} | ${r.level === 'info' ? '-' : r.pass ? 'pass' : '**FAIL**'} |`),
 ].join('\n');
 if (process.env.GITHUB_STEP_SUMMARY) {
-  appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Brand contrast (WCAG AA)\n\n${failing.length ? `**${failing.length} failing**` : `All ${gating.length} checks pass.`} Download the \`brand-preview\` artifact and open \`dist/preview.html\` to see the change.\n\n${table}\n`);
+  appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Brand contrast (WCAG AA)\n\n${failing.length ? `**${failing.length} failing**` : `All ${gating.length} checks pass.`} Download the \`brand-site\` artifact and open \`index.html\` to see the change.\n\n${table}\n`);
 }
 
 if (errors.length) fail();

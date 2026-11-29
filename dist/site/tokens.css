@@ -1,0 +1,124 @@
+/*
+ * @akysbusa/naig-brand: CSS variables (light in :root, dark under .dark)
+ * Generated from tokens/*.json by `npm run build`. Do not edit; change the tokens instead.
+ */
+:root {
+  --accent: #f2f0ee; /* brand.color.stone-100 */
+  --accent-foreground: #1b2637; /* brand.color.ink */
+  --background: #fbfaf9; /* brand.color.paper */
+  --border: #e6e3e0; /* brand.color.stone-200 */
+  --card: #ffffff; /* brand.color.white */
+  --card-foreground: #1b2637; /* brand.color.ink */
+  --chart-1: #0a3161; /* brand.color.navy */
+  --chart-2: #d80621; /* brand.color.red */
+  --chart-3: #1a5193; /* brand.color.navy-light */
+  --chart-4: hsl(35 90% 55%);
+  --chart-5: hsl(215 15% 45%);
+  --chart-line-3: #ab6400;
+  --chart-series-1: #0090ff;
+  --chart-series-2: #e5484d;
+  --chart-series-3: #ffc53d;
+  --chart-series-4: #46a758;
+  --chart-series-5: #8b8d98;
+  --destructive: hsl(352 90% 42%);
+  --destructive-foreground: #ffffff; /* brand.color.white */
+  --foreground: #1b2637; /* brand.color.ink */
+  --input: #e6e3e0; /* brand.color.stone-200 */
+  --muted: #f2f0ee; /* brand.color.stone-100 */
+  --muted-foreground: #414f62; /* brand.color.slate */
+  --naig-blue: #0a3161; /* brand.color.navy */
+  --naig-blue-dark: #051e3d; /* brand.color.navy-dark */
+  --naig-blue-light: #1a5193; /* brand.color.navy-light */
+  --naig-red: #d80621; /* brand.color.red */
+  --naig-red-dark: #9d071b; /* brand.color.red-dark */
+  --naig-red-light: #ee2b45; /* brand.color.red-light */
+  --naig-red-onprimary: hsl(352 85% 78%);
+  --naig-sand: #f2e6d2; /* brand.color.sand */
+  --popover: #ffffff; /* brand.color.white */
+  --popover-foreground: #1b2637; /* brand.color.ink */
+  --primary: #0a3161; /* brand.color.navy */
+  --primary-foreground: #ffffff; /* brand.color.white */
+  --ring: #0a3161; /* brand.color.navy */
+  --secondary: #d80621; /* brand.color.red */
+  --secondary-foreground: #ffffff; /* brand.color.white */
+  --sidebar: hsl(213 80% 15%);
+  --sidebar-accent: hsl(213 70% 28%);
+  --sidebar-accent-foreground: #f8f2e7; /* brand.color.sand-light */
+  --sidebar-border: hsl(213 60% 24%);
+  --sidebar-foreground: #f8f2e7; /* brand.color.sand-light */
+  --sidebar-primary: #d80621; /* brand.color.red */
+  --sidebar-primary-foreground: #ffffff; /* brand.color.white */
+  --sidebar-ring: #f8f2e7; /* brand.color.sand-light */
+  --status-danger-bg: #feebec;
+  --status-danger-border: #fdbdbe;
+  --status-danger-text: #ce2c31;
+  --status-info-bg: #e6f4fe;
+  --status-info-border: #acd8fc;
+  --status-info-text: #113264;
+  --status-neutral-bg: #f0f0f3;
+  --status-neutral-border: #d9d9e0;
+  --status-neutral-text: #60646c;
+  --status-success-bg: #e9f6e9;
+  --status-success-border: #b2ddb5;
+  --status-success-text: #2a7e3b;
+  --status-warning-bg: #fff7c2;
+  --status-warning-border: #f3d673;
+  --status-warning-text: #4f3422;
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+  --gradient-card: linear-gradient(180deg, #ffffff 0%, #fbfaf9 100%);
+  --gradient-hero: linear-gradient(140deg, hsl(213 85% 11%) 0%, #0a3161 55%, hsl(213 65% 32%) 100%);
+  --gradient-red: linear-gradient(135deg, #9d071b 0%, #d80621 60%, #ee2b45 100%);
+  --gradient-veil: linear-gradient(180deg, hsl(213 85% 8% / 0.58) 0%, hsl(213 85% 8% / 0.52) 42%, hsl(213 85% 6% / 0.84) 100%);
+  --naig-font-body: "Manrope", ui-sans-serif, system-ui, sans-serif; /* brand.font.body */
+  --naig-font-heading: "Sora", ui-sans-serif, system-ui, sans-serif; /* brand.font.heading */
+  --radius: 1rem; /* brand.radius */
+  --shadow-card: 0 1px 2px 0 hsl(213 81% 15% / 0.04), 0 8px 24px -12px hsl(213 81% 15% / 0.12);
+  --shadow-card-hover: 0 2px 4px 0 hsl(213 81% 15% / 0.06), 0 24px 48px -20px hsl(213 81% 15% / 0.22);
+  --shadow-red: 0 10px 30px -12px hsl(352 95% 44% / 0.55);
+}
+
+.dark {
+  --accent: hsl(213 35% 20%);
+  --accent-foreground: #f8f2e7; /* brand.color.sand-light */
+  --background: hsl(213 50% 8%);
+  --border: hsl(213 30% 22%);
+  --card: hsl(213 45% 12%);
+  --card-foreground: #f8f2e7; /* brand.color.sand-light */
+  --chart-1: hsl(213 85% 72%);
+  --chart-2: #ee2b45; /* brand.color.red-light */
+  --chart-3: hsl(35 90% 55%);
+  --chart-4: hsl(264 70% 70%);
+  --chart-5: hsl(0 75% 65%);
+  --chart-line-3: #ffca16;
+  --destructive: hsl(0 84% 64%);
+  --destructive-foreground: #051e3d; /* brand.color.navy-dark */
+  --foreground: #f8f2e7; /* brand.color.sand-light */
+  --input: hsl(213 30% 22%);
+  --muted: hsl(213 35% 18%);
+  --muted-foreground: hsl(213 20% 72%);
+  --popover: hsl(213 45% 12%);
+  --popover-foreground: #f8f2e7; /* brand.color.sand-light */
+  --primary: hsl(213 85% 72%);
+  --primary-foreground: #051e3d; /* brand.color.navy-dark */
+  --ring: hsl(213 85% 72%);
+  --sidebar: hsl(213 55% 10%);
+  --sidebar-accent: hsl(213 50% 20%);
+  --sidebar-border: hsl(213 40% 18%);
+  --status-danger-bg: #3b1219;
+  --status-danger-border: #72232d;
+  --status-danger-text: #ff9592;
+  --status-info-bg: #0d2847;
+  --status-info-border: #104d87;
+  --status-info-text: #70b8ff;
+  --status-neutral-bg: #212225;
+  --status-neutral-border: #363a3f;
+  --status-neutral-text: #b0b4ba;
+  --status-success-bg: #1b2a1e;
+  --status-success-border: #2d5736;
+  --status-success-text: #71d083;
+  --status-warning-bg: #302008;
+  --status-warning-border: #5c3d05;
+  --status-warning-text: #ffca16;
+  --gradient-card: linear-gradient(180deg, hsl(213 45% 12%) 0%, hsl(213 50% 8%) 100%);
+  --gradient-hero: linear-gradient(135deg, hsl(213 70% 9%) 0%, hsl(213 65% 16%) 50%, hsl(213 55% 24%) 100%);
+}

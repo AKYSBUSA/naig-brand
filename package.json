@@ -1,18 +1,18 @@
 {
   "name": "@akysbusa/naig-brand",
   "version": "0.1.0",
-  "description": "NAIG 2027 brand: design tokens (W3C DTCG), CSS variables for Tailwind v4 and v3, email colours, logo and favicon.",
+  "private": true,
+  "description": "NAIG 2027 brand: design tokens (W3C DTCG), CSS variables for Tailwind v4 and v3, email colours, logo and favicon. Installed from GitHub by tag; not published to npm.",
   "license": "UNLICENSED",
   "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AKYSBUSA/naig-brand.git"
   },
-  "publishConfig": {
-    "access": "public"
-  },
+  "homepage": "https://akysbusa.github.io/naig-brand/",
   "files": [
     "dist",
+    "!dist/site",
     "assets",
     "tokens",
     "BRAND.md",
@@ -50,11 +50,11 @@
     "check": "npm run build && node scripts/check.mjs && npm run check:hex",
     "check:hex": "node scripts/sync-hex.mjs --check",
     "check:contrast": "node scripts/check.mjs",
+    "check:dist": "node scripts/check-dist.mjs",
     "sync-hex": "node scripts/sync-hex.mjs",
     "lint": "tz check",
     "test": "npm run check",
-    "preview": "npm run build && node scripts/serve-preview.mjs",
-    "prepack": "npm run build"
+    "preview": "npm run build && node scripts/serve-preview.mjs"
   },
   "engines": {
     "node": ">=20"

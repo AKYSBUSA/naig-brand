@@ -24,16 +24,16 @@ jobs:
         run: npm run build
       - name: Contract and WCAG contrast
         run: node scripts/check.mjs
-      - name: Upload preview
+      # Reviewers download this and open index.html to see the change before approving.
+      - name: Upload brand site preview
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: brand-preview
-          path: |
-            dist/
-            assets/
+          name: brand-site
+          path: dist/site/
           if-no-files-found: ignore
       - name: Hex sync (components match hex)
         run: npm run check:hex
-      - name: Package contents
-        run: npm pack --dry-run
+      # dist/ is committed and mirrored into the apps, so it must match the tokens.
+      - name: Committed dist/ matches a fresh build
+        run: npm run check:dist

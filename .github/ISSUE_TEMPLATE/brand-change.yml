@@ -1,0 +1,61 @@
+name: Brand change request
+description: Ask for a change to the NAIG colours, fonts, logo or favicon. No technical knowledge needed.
+title: "Brand change: "
+labels: ["brand-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the NAIG brand up to date. Fill in what you can; a developer will follow up with any questions and prepare the change for you to approve.
+        Current values are on the brand site: https://akysbusa.github.io/naig-brand/
+  - type: dropdown
+    id: area
+    attributes:
+      label: What do you want to change?
+      options:
+        - A colour
+        - A font
+        - The logo or favicon
+        - Corner rounding
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Which one?
+      description: The name shown on the brand site, for example "red", "navy-light" or "Headings font".
+      placeholder: red
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Current value
+      description: Copy it from the brand site, for example "#D80621" or "Sora".
+      placeholder: "#D80621"
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed value or reference
+      description: A hex code, a Google Fonts name, or attach an image (drag it into this box). For a new logo, attach the file, ideally a PNG and an SVG.
+      placeholder: "#C8102E, to match the printed banners"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why?
+      description: What prompted this, and where it matters most (website, apps, emails, print).
+    validations:
+      required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: How urgent is it?
+      options:
+        - No rush
+        - Within a month
+        - Within a week (please say why above)
+    validations:
+      required: true

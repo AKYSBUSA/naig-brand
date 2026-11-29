@@ -1,0 +1,126 @@
+/*
+ * @akysbusa/naig-brand: Tailwind v3 variables as bare HSL triplets, for hsl(var(--x)). Use with tailwind-preset.cjs.
+ * Generated from tokens/*.json by `npm run build`. Do not edit; change the tokens instead.
+ */
+:root {
+  --accent: 30 13.3% 94.1%; /* brand.color.stone-100 */
+  --accent-foreground: 216.4 34.1% 16.1%; /* brand.color.ink */
+  --background: 30 20% 98%; /* brand.color.paper */
+  --border: 30 10.7% 89%; /* brand.color.stone-200 */
+  --card: 0 0% 100%; /* brand.color.white */
+  --card-foreground: 216.4 34.1% 16.1%; /* brand.color.ink */
+  --chart-1: 213.1 81.3% 21%; /* brand.color.navy */
+  --chart-2: 352.3 94.6% 43.5%; /* brand.color.red */
+  --chart-3: 212.7 69.9% 33.9%; /* brand.color.navy-light */
+  --chart-4: 35 90% 55%;
+  --chart-5: 215 15% 45%;
+  --chart-line-3: 35.1 100% 33.5%;
+  --chart-series-1: 206.1 100% 50%;
+  --chart-series-2: 358.1 75.1% 59%;
+  --chart-series-3: 42.1 100% 62%;
+  --chart-series-4: 131.1 40.9% 46.5%;
+  --chart-series-5: 230.8 5.9% 57.1%;
+  --destructive: 352 90% 42%;
+  --destructive-foreground: 0 0% 100%; /* brand.color.white */
+  --foreground: 216.4 34.1% 16.1%; /* brand.color.ink */
+  --input: 30 10.7% 89%; /* brand.color.stone-200 */
+  --muted: 30 13.3% 94.1%; /* brand.color.stone-100 */
+  --muted-foreground: 214.5 20.2% 32%; /* brand.color.slate */
+  --naig-blue: 213.1 81.3% 21%; /* brand.color.navy */
+  --naig-blue-dark: 213.2 84.8% 12.9%; /* brand.color.navy-dark */
+  --naig-blue-light: 212.7 69.9% 33.9%; /* brand.color.navy-light */
+  --naig-red: 352.3 94.6% 43.5%; /* brand.color.red */
+  --naig-red-dark: 352 91.5% 32.2%; /* brand.color.red-dark */
+  --naig-red-light: 352 85.2% 55.1%; /* brand.color.red-light */
+  --naig-red-onprimary: 352 85% 78%;
+  --naig-sand: 37.5 55.2% 88.6%; /* brand.color.sand */
+  --popover: 0 0% 100%; /* brand.color.white */
+  --popover-foreground: 216.4 34.1% 16.1%; /* brand.color.ink */
+  --primary: 213.1 81.3% 21%; /* brand.color.navy */
+  --primary-foreground: 0 0% 100%; /* brand.color.white */
+  --ring: 213.1 81.3% 21%; /* brand.color.navy */
+  --secondary: 352.3 94.6% 43.5%; /* brand.color.red */
+  --secondary-foreground: 0 0% 100%; /* brand.color.white */
+  --sidebar: 213 80% 15%;
+  --sidebar-background: 213 80% 15%;
+  --sidebar-accent: 213 70% 28%;
+  --sidebar-accent-foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --sidebar-border: 213 60% 24%;
+  --sidebar-foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --sidebar-primary: 352.3 94.6% 43.5%; /* brand.color.red */
+  --sidebar-primary-foreground: 0 0% 100%; /* brand.color.white */
+  --sidebar-ring: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --status-danger-bg: 356.8 90.5% 95.9%;
+  --status-danger-border: 359.1 94.1% 86.7%;
+  --status-danger-text: 358.1 64.8% 49%;
+  --status-info-bg: 205 92.3% 94.9%;
+  --status-info-border: 207 93% 83.1%;
+  --status-info-text: 216.1 70.9% 22.9%;
+  --status-neutral-bg: 240 11.1% 94.7%;
+  --status-neutral-border: 240 10.1% 86.5%;
+  --status-neutral-text: 220 5.9% 40%;
+  --status-success-bg: 120 41.9% 93.9%;
+  --status-success-border: 124.2 38.7% 78.2%;
+  --status-success-text: 132.1 50% 32.9%;
+  --status-warning-bg: 52.1 100% 88%;
+  --status-warning-border: 46.4 84.2% 70.2%;
+  --status-warning-text: 24 39.8% 22.2%;
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+  --gradient-card: linear-gradient(180deg, #ffffff 0%, #fbfaf9 100%);
+  --gradient-hero: linear-gradient(140deg, hsl(213 85% 11%) 0%, #0a3161 55%, hsl(213 65% 32%) 100%);
+  --gradient-red: linear-gradient(135deg, #9d071b 0%, #d80621 60%, #ee2b45 100%);
+  --gradient-veil: linear-gradient(180deg, hsl(213 85% 8% / 0.58) 0%, hsl(213 85% 8% / 0.52) 42%, hsl(213 85% 6% / 0.84) 100%);
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif; /* brand.font.body */
+  --font-heading: "Sora", ui-sans-serif, system-ui, sans-serif; /* brand.font.heading */
+  --radius: 1rem; /* brand.radius */
+  --shadow-card: 0 1px 2px 0 hsl(213 81% 15% / 0.04), 0 8px 24px -12px hsl(213 81% 15% / 0.12);
+  --shadow-card-hover: 0 2px 4px 0 hsl(213 81% 15% / 0.06), 0 24px 48px -20px hsl(213 81% 15% / 0.22);
+  --shadow-red: 0 10px 30px -12px hsl(352 95% 44% / 0.55);
+}
+
+.dark {
+  --accent: 213 35% 20%;
+  --accent-foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --background: 213 50% 8%;
+  --border: 213 30% 22%;
+  --card: 213 45% 12%;
+  --card-foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --chart-1: 213 85% 72%;
+  --chart-2: 352 85.2% 55.1%; /* brand.color.red-light */
+  --chart-3: 35 90% 55%;
+  --chart-4: 264 70% 70%;
+  --chart-5: 0 75% 65%;
+  --chart-line-3: 46.4 100% 54.3%;
+  --destructive: 0 84% 64%;
+  --destructive-foreground: 213.2 84.8% 12.9%; /* brand.color.navy-dark */
+  --foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --input: 213 30% 22%;
+  --muted: 213 35% 18%;
+  --muted-foreground: 213 20% 72%;
+  --popover: 213 45% 12%;
+  --popover-foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
+  --primary: 213 85% 72%;
+  --primary-foreground: 213.2 84.8% 12.9%; /* brand.color.navy-dark */
+  --ring: 213 85% 72%;
+  --sidebar: 213 55% 10%;
+  --sidebar-background: 213 55% 10%;
+  --sidebar-accent: 213 50% 20%;
+  --sidebar-border: 213 40% 18%;
+  --status-danger-bg: 349.8 53.2% 15.1%;
+  --status-danger-border: 352.4 53% 29.2%;
+  --status-danger-text: 1.7 100% 78.6%;
+  --status-info-bg: 212.1 69% 16.5%;
+  --status-info-border: 209.2 78.8% 29.6%;
+  --status-info-text: 209.8 100% 72%;
+  --status-neutral-bg: 225 5.7% 13.7%;
+  --status-neutral-border: 213.3 7.7% 22.9%;
+  --status-neutral-text: 216 6.8% 71%;
+  --status-success-bg: 132 21.7% 13.5%;
+  --status-success-border: 132.9 31.8% 25.9%;
+  --status-success-text: 131.4 50.3% 62.9%;
+  --status-warning-bg: 36 71.4% 11%;
+  --status-warning-border: 38.6 89.7% 19%;
+  --status-warning-text: 46.4 100% 54.3%;
+  --gradient-card: linear-gradient(180deg, hsl(213 45% 12%) 0%, hsl(213 50% 8%) 100%);
+  --gradient-hero: linear-gradient(135deg, hsl(213 70% 9%) 0%, hsl(213 65% 16%) 50%, hsl(213 55% 24%) 100%);
+}

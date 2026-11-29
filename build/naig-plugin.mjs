@@ -7,11 +7,12 @@
 //   tailwind-preset.cjs  Tailwind v3 preset (naig-web, until it moves to v4)
 //   email.json / .ts / .js / .d.ts   hex constants for HTML email and Supabase auth templates
 //   index.js / index.d.ts            JS entry: fonts, Google Fonts URL, resolved colours, email constants
-//   tokens.json          resolved values per theme (used by the checks and the preview)
-//   preview.html         static preview page for reviewers
+//   tokens.json          resolved values per theme (used by the checks and the site)
+//   site/                the brand site for marketing (GitHub Pages): index.html, tokens.css, assets
 import { dtcgToCss, dtcgToRgba, dtcgToTriplet, rgbToHex } from '../scripts/lib/color.mjs';
 import { evaluate } from '../scripts/lib/contrast.mjs';
-import { renderPreview } from './preview.mjs';
+import { readFileSync } from 'node:fs';
+import { renderSite } from './site.mjs';
 
 const GENERIC_FAMILIES = new Set(['serif', 'sans-serif', 'monospace', 'cursive', 'fantasy', 'system-ui', 'ui-sans-serif', 'ui-serif', 'ui-monospace', 'ui-rounded', 'emoji', 'math', 'fangsong']);
 const HEADER = (what) => `/*\n * @akysbusa/naig-brand: ${what}\n * Generated from tokens/*.json by \`npm run build\`. Do not edit; change the tokens instead.\n */\n`;
@@ -95,8 +96,13 @@ export default function naigPlugin(options) {
         '',
       ].join('\n'));
 
-      // ---- preview ----
-      outputFile('preview.html', renderPreview({ resolved, contrast: evaluate(resolved.themes), lightNames: Object.keys(light) }));
+      // ---- brand site (GitHub Pages) ----
+      const tokensCss = HEADER('CSS variables (light in :root, dark under .dark)') + block(':root', light, cssValue) + '\n' + block('.dark', darkOnly, cssValue);
+      outputFile('site/index.html', renderSite({ resolved, contrast: evaluate(resolved.themes), email }));
+      outputFile('site/tokens.css', tokensCss);
+      for (const f of ['logo-mark.png', 'favicon.png', 'favicon.ico']) {
+        outputFile(`site/assets/${f}`, readFileSync(new URL(`../assets/${f}`, import.meta.url)));
+      }
     },
   };
 }

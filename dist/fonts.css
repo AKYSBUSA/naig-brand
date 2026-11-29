@@ -1,0 +1,5 @@
+/*
+ * @akysbusa/naig-brand: web fonts. Import first, before "tailwindcss".
+ * Generated from tokens/*.json by `npm run build`. Do not edit; change the tokens instead.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap");

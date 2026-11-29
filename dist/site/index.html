@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAIG 2027 brand</title>
+<meta name="description" content="Colours, fonts, logo and examples for the North American Ismaili Games 2027 brand.">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; font-family: var(--naig-font-body); font-size: 16px; line-height: 1.6; background: var(--background); color: var(--foreground); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, h4 { font-family: var(--naig-font-heading); letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 .5em; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+  h3 { font-size: 1.2rem; }
+  p { margin: 0 0 1em; }
+  a { color: var(--primary); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+  .muted { color: var(--muted-foreground); }
+  .small { font-size: .85rem; }
+  .lead { color: var(--muted-foreground); max-width: 60ch; }
+
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--card); padding: 8px 12px; border-radius: 8px; z-index: 50; }
+  .skip:focus { left: 16px; }
+
+  nav.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--background) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+  nav.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; }
+  nav.top .brand { display: flex; align-items: center; gap: 10px; font-family: var(--naig-font-heading); font-weight: 700; color: var(--foreground); text-decoration: none; white-space: nowrap; }
+  nav.top .brand img { width: 32px; height: 32px; }
+  nav.top ul { display: flex; gap: 4px; list-style: none; margin: 0 0 0 auto; padding: 0; overflow-x: auto; scrollbar-width: none; }
+  nav.top ul a { display: block; padding: 6px 10px; border-radius: 999px; color: var(--foreground); text-decoration: none; font-size: .9rem; white-space: nowrap; }
+  nav.top ul a:hover { background: var(--accent); }
+  @media (max-width: 760px) { nav.top ul { display: none; } }
+
+  header.hero { background: var(--gradient-hero); color: #fff; }
+  header.hero .wrap { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
+  header.hero .kicker { font-family: var(--naig-font-heading); font-weight: 600; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase; color: var(--naig-red-onprimary); margin-bottom: 12px; }
+  header.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); letter-spacing: -0.035em; margin-bottom: 16px; }
+  header.hero p.intro { font-size: 1.15rem; max-width: 56ch; color: #f8f2e7; }
+  header.hero .mark { width: clamp(120px, 22vw, 220px); aspect-ratio: 1; background: #fff; border-radius: 28px; padding: 16px; box-shadow: var(--shadow-card-hover); }
+  header.hero .mark img { width: 100%; height: 100%; object-fit: contain; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  @media (max-width: 640px) { header.hero .wrap { grid-template-columns: 1fr; padding-top: 40px; padding-bottom: 40px; } header.hero .mark { order: -1; } }
+
+  section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+  section:nth-of-type(even) { background: var(--card); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid transparent; border-radius: calc(var(--radius) - 4px); padding: 10px 18px; font: 600 .95rem var(--naig-font-body); text-decoration: none; cursor: pointer; transition: background .2s var(--ease-brand), box-shadow .2s var(--ease-brand); }
+  .btn:focus-visible, .copy:focus-visible, nav.top a:focus-visible, input:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+  .btn.primary { background: var(--primary); color: var(--primary-foreground); box-shadow: var(--shadow-card); }
+  .btn.secondary { background: var(--secondary); color: var(--secondary-foreground); box-shadow: var(--shadow-red); }
+  .btn.destructive { background: var(--destructive); color: var(--destructive-foreground); }
+  .btn.outline { background: transparent; color: var(--foreground); border-color: var(--input); }
+  .btn.on-dark { background: #fff; color: var(--naig-blue); }
+  .btn.ghost-dark { background: transparent; color: #fff; border-color: rgb(255 255 255 / .5); }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-card); }
+  section:nth-of-type(even) .card { background: var(--background); }
+  .card h3 { margin-bottom: 6px; }
+
+  .group { margin-top: 32px; }
+  .swatches { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .swatch { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--card); }
+  section:nth-of-type(even) .swatch { background: var(--background); }
+  .swatch .chip { height: 110px; display: flex; align-items: flex-end; padding: 12px; font-family: var(--naig-font-heading); font-weight: 600; border-bottom: 1px solid var(--border); }
+  .swatch .meta { padding: 12px; }
+  .swatch .meta p { margin: 0 0 4px; }
+  .swatch .hex { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 700; }
+  .swatch .rgb { font-size: .85rem; color: var(--muted-foreground); }
+  .swatch .use { font-size: .9rem; }
+  .copy { border: 1px solid var(--border); background: transparent; color: var(--foreground); border-radius: 999px; padding: 2px 10px; font: 600 .75rem var(--naig-font-body); cursor: pointer; }
+
+  .type-specimen { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .type-specimen .big { font-size: clamp(3rem, 8vw, 5rem); line-height: 1; margin: 8px 0 16px; }
+  .weights span { display: inline-block; margin: 0 14px 6px 0; }
+  .scale p { margin: 0 0 10px; }
+
+  .logos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .logo-tile { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--background); }
+  .logo-tile .art { aspect-ratio: 16 / 10; display: grid; place-items: center; padding: 16px; }
+  .logo-tile .art img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .logo-tile .art.navy { background: var(--naig-blue); }
+  .logo-tile .art.navy img { background: #fff; border-radius: 20px; padding: 10px; max-height: 70%; }
+  .logo-tile .meta { padding: 14px; border-top: 1px solid var(--border); }
+  .dodont { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+  .dodont ul { margin: 0; padding-left: 20px; }
+
+  .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+  .panel { background: var(--background); color: var(--foreground); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+  .panel > h3 { display: flex; justify-content: space-between; align-items: center; }
+  .panel .card { background: var(--card); margin-bottom: 14px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .alert { border: 1px solid; border-radius: calc(var(--radius) - 4px); padding: 10px 14px; margin: 0 0 8px; font-size: .92rem; }
+  .alert strong { display: block; }
+  .pill { display: inline-block; font-size: .78rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid; }
+  label.field { display: block; font-weight: 600; font-size: .9rem; margin-bottom: 4px; }
+  input.field { width: 100%; padding: 9px 12px; border-radius: calc(var(--radius) - 4px); border: 1px solid var(--input); background: var(--card); color: var(--foreground); font: inherit; }
+  .hint { font-size: .85rem; color: var(--muted-foreground); margin: 4px 0 0; }
+  .err { font-size: .85rem; color: var(--destructive); margin: 4px 0 0; }
+  .side { display: grid; grid-template-columns: 170px 1fr; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); min-height: 180px; }
+  .side nav { background: var(--sidebar); color: var(--sidebar-foreground); padding: 12px; font-size: .9rem; }
+  .side nav div { padding: 7px 10px; border-radius: calc(var(--radius) - 8px); margin-bottom: 2px; }
+  .side nav .active { background: var(--sidebar-primary); color: var(--sidebar-primary-foreground); font-weight: 600; }
+  .side nav .hover { background: var(--sidebar-accent); color: var(--sidebar-accent-foreground); }
+  .side .content { background: var(--card); padding: 14px; }
+  .bars { display: flex; align-items: flex-end; gap: 8px; height: 70px; margin-top: 8px; }
+  .bars span { flex: 1; border-radius: 4px 4px 0 0; }
+
+  .email-frame { max-width: 640px; margin: 0 auto; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-card); }
+  .email-frame .chrome { background: var(--muted); padding: 10px 14px; font-size: .85rem; color: var(--muted-foreground); border-bottom: 1px solid var(--border); }
+  .email-frame .chrome strong { color: var(--foreground); }
+
+  .summary { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: var(--radius); border: 1px solid; margin-bottom: 20px; }
+  .summary.ok { background: var(--status-success-bg); color: var(--status-success-text); border-color: var(--status-success-border); }
+  .summary.bad { background: var(--status-danger-bg); color: var(--status-danger-text); border-color: var(--status-danger-border); }
+  .table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 620px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  thead th { background: var(--muted); font-family: var(--naig-font-heading); font-size: .85rem; }
+  tbody tr:last-child td { border-bottom: 0; }
+  td .badge { display: inline-block; font-size: .75rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-right: 4px; }
+  td.pass .badge { background: var(--status-success-bg); color: var(--status-success-text); border: 1px solid var(--status-success-border); }
+  td.fail .badge { background: var(--status-danger-bg); color: var(--status-danger-text); border: 1px solid var(--status-danger-border); }
+
+  .steps { counter-reset: step; list-style: none; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .steps li { counter-increment: step; background: var(--background); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+  .steps li::before { content: counter(step); display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--primary); color: var(--primary-foreground); font-family: var(--naig-font-heading); font-weight: 700; margin-bottom: 10px; }
+  .steps h3 { font-size: 1.05rem; }
+
+  footer { padding: 32px 0 48px; font-size: .9rem; color: var(--muted-foreground); }
+  pre { background: var(--muted); border: 1px solid var(--border); border-radius: calc(var(--radius) - 4px); padding: 12px; overflow-x: auto; font-size: .85rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/favicon.png" alt="" width="32" height="32">NAIG 2027 brand</a>
+    <ul>
+      <li><a href="#colours">Colours</a></li>
+      <li><a href="#type">Fonts</a></li>
+      <li><a href="#logo">Logo</a></li>
+      <li><a href="#examples">Examples</a></li>
+      <li><a href="#email">Email</a></li>
+      <li><a href="#contrast">Readability</a></li>
+      <li><a href="#change">Request a change</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kicker">North American Ismaili Games 2027</p>
+      <h1>Our brand, in one place</h1>
+      <p class="intro">The colours, fonts and logo used across the NAIG website, registration, the Volunteer Hub, the Support Hub and the Ops Hub. Change something here, and every one of them follows.</p>
+      <div class="hero-actions">
+        <a class="btn on-dark" href="#colours">See the colours</a>
+        <a class="btn ghost-dark" href="https://github.com/AKYSBUSA/naig-brand/issues/new?template=brand-change.yml">Request a change</a>
+      </div>
+    </div>
+    <div class="mark"><img src="assets/favicon.png" alt="NAIG 2027 logo: a red maple leaf and a navy star around a torch"></div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="overview">
+  <div class="wrap">
+    <h2>What this is</h2>
+    <p class="lead">One shared source for the NAIG look. The websites and apps read their colours, fonts and logo from here instead of keeping their own copies, so they stay consistent.</p>
+    <div class="cards">
+      <div class="card"><h3>Marketing owns</h3><p>The colours, the fonts, the corner rounding, the logo and the favicon.</p></div>
+      <div class="card"><h3>Developers own</h3><p>Where each colour is used in the apps: which colour a button, a menu, an error or the dark mode gets.</p></div>
+      <div class="card"><h3>Every change is reviewed</h3><p>A marketing owner and a developer both approve. Automatic checks make sure text stays readable.</p></div>
+    </div>
+    <p class="small muted" style="margin-top:16px">Version 0.1.0. Starting point: the public website (naismailigames.com) as of 28 November 2026.</p>
+  </div>
+</section>
+
+<section id="colours">
+  <div class="wrap">
+    <h2>Colours</h2>
+    <p class="lead">Click <strong>Copy</strong> to copy a hex code for design tools, slides or print briefs. For print, ask the printer to match the hex; we don't have official CMYK or Pantone values yet.</p>
+    <div class="group"><h3>Navy</h3><p class="lead">Our main colour. Use it for headings, buttons, links and large brand areas.</p><ul class="swatches"><li class="swatch">
+        <div class="chip" style="background:#0a3161;color:#ffffff"><span>navy</span></div>
+        <div class="meta">
+          <p class="hex"><code>#0A3161</code><button type="button" class="copy" data-copy="#0A3161" aria-label="Copy #0A3161">Copy</button></p>
+          <p class="rgb">RGB 10, 49, 97</p>
+          <p class="use">Deep Navy. Main brand colour: buttons, links, headings, focus rings.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#1a5193;color:#ffffff"><span>navy-light</span></div>
+        <div class="meta">
+          <p class="hex"><code>#1A5193</code><button type="button" class="copy" data-copy="#1A5193" aria-label="Copy #1A5193">Copy</button></p>
+          <p class="rgb">RGB 26, 81, 147</p>
+          <p class="use">Lighter navy for gradients and secondary charts.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#051e3d;color:#ffffff"><span>navy-dark</span></div>
+        <div class="meta">
+          <p class="hex"><code>#051E3D</code><button type="button" class="copy" data-copy="#051E3D" aria-label="Copy #051E3D">Copy</button></p>
+          <p class="rgb">RGB 5, 30, 61</p>
+          <p class="use">Darkest navy: email headers, deep backgrounds, text on light navy.</p>
+        </div>
+      </li></ul></div>
+<div class="group"><h3>Red</h3><p class="lead">Our accent. Use it for the one thing you most want people to do, such as Register. Red also signals errors, so use it sparingly.</p><ul class="swatches"><li class="swatch">
+        <div class="chip" style="background:#d80621;color:#ffffff"><span>red</span></div>
+        <div class="meta">
+          <p class="hex"><code>#D80621</code><button type="button" class="copy" data-copy="#D80621" aria-label="Copy #D80621">Copy</button></p>
+          <p class="rgb">RGB 216, 6, 33</p>
+          <p class="use">NAIG Red. Accent and call-to-action colour.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#ee2b45;color:#ffffff"><span>red-light</span></div>
+        <div class="meta">
+          <p class="hex"><code>#EE2B45</code><button type="button" class="copy" data-copy="#EE2B45" aria-label="Copy #EE2B45">Copy</button></p>
+          <p class="rgb">RGB 238, 43, 69</p>
+          <p class="use">Lighter red for gradients and the 2027 wordmark.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#9d071b;color:#ffffff"><span>red-dark</span></div>
+        <div class="meta">
+          <p class="hex"><code>#9D071B</code><button type="button" class="copy" data-copy="#9D071B" aria-label="Copy #9D071B">Copy</button></p>
+          <p class="rgb">RGB 157, 7, 27</p>
+          <p class="use">Darker red for gradients and pressed states.</p>
+        </div>
+      </li></ul></div>
+<div class="group"><h3>Sand</h3><p class="lead">A warm supporting colour for panels, highlights and text on navy.</p><ul class="swatches"><li class="swatch">
+        <div class="chip" style="background:#f2e6d2;color:#1b2637"><span>sand</span></div>
+        <div class="meta">
+          <p class="hex"><code>#F2E6D2</code><button type="button" class="copy" data-copy="#F2E6D2" aria-label="Copy #F2E6D2">Copy</button></p>
+          <p class="rgb">RGB 242, 230, 210</p>
+          <p class="use">Sand. Warm supporting colour for panels and highlights.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#f8f2e7;color:#1b2637"><span>sand-light</span></div>
+        <div class="meta">
+          <p class="hex"><code>#F8F2E7</code><button type="button" class="copy" data-copy="#F8F2E7" aria-label="Copy #F8F2E7">Copy</button></p>
+          <p class="rgb">RGB 248, 242, 231</p>
+          <p class="use">Pale sand: text on navy surfaces.</p>
+        </div>
+      </li></ul></div>
+<div class="group"><h3>Text and backgrounds</h3><p class="lead">Quiet colours for reading text, page backgrounds and dividers.</p><ul class="swatches"><li class="swatch">
+        <div class="chip" style="background:#1b2637;color:#ffffff"><span>ink</span></div>
+        <div class="meta">
+          <p class="hex"><code>#1B2637</code><button type="button" class="copy" data-copy="#1B2637" aria-label="Copy #1B2637">Copy</button></p>
+          <p class="rgb">RGB 27, 38, 55</p>
+          <p class="use">Body text colour.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#414f62;color:#ffffff"><span>slate</span></div>
+        <div class="meta">
+          <p class="hex"><code>#414F62</code><button type="button" class="copy" data-copy="#414F62" aria-label="Copy #414F62">Copy</button></p>
+          <p class="rgb">RGB 65, 79, 98</p>
+          <p class="use">Secondary (muted) text colour.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#fbfaf9;color:#1b2637"><span>paper</span></div>
+        <div class="meta">
+          <p class="hex"><code>#FBFAF9</code><button type="button" class="copy" data-copy="#FBFAF9" aria-label="Copy #FBFAF9">Copy</button></p>
+          <p class="rgb">RGB 251, 250, 249</p>
+          <p class="use">Page background: a warm off-white.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#f2f0ee;color:#1b2637"><span>stone-100</span></div>
+        <div class="meta">
+          <p class="hex"><code>#F2F0EE</code><button type="button" class="copy" data-copy="#F2F0EE" aria-label="Copy #F2F0EE">Copy</button></p>
+          <p class="rgb">RGB 242, 240, 238</p>
+          <p class="use">Subtle warm grey for quiet panels and hover backgrounds.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#e6e3e0;color:#1b2637"><span>stone-200</span></div>
+        <div class="meta">
+          <p class="hex"><code>#E6E3E0</code><button type="button" class="copy" data-copy="#E6E3E0" aria-label="Copy #E6E3E0">Copy</button></p>
+          <p class="rgb">RGB 230, 227, 224</p>
+          <p class="use">Warm grey for borders and dividers.</p>
+        </div>
+      </li><li class="swatch">
+        <div class="chip" style="background:#ffffff;color:#1b2637"><span>white</span></div>
+        <div class="meta">
+          <p class="hex"><code>#FFFFFF</code><button type="button" class="copy" data-copy="#FFFFFF" aria-label="Copy #FFFFFF">Copy</button></p>
+          <p class="rgb">RGB 255, 255, 255</p>
+          <p class="use">White: cards and text on navy or red.</p>
+        </div>
+      </li></ul></div>
+  </div>
+</section>
+
+<section id="type">
+  <div class="wrap">
+    <h2>Fonts</h2>
+    <p class="lead">Both fonts are free from Google Fonts. Install them on your computer to use them in documents and slides.</p>
+    <div class="type-specimen">
+      <div class="card">
+        <p class="muted small">Headings</p>
+        <h3 style="font-size:1.6rem">Sora</h3>
+        <p class="big" style="font-family:var(--naig-font-heading);font-weight:700;letter-spacing:-0.035em">Aa</p>
+        <p class="weights" style="font-family:var(--naig-font-heading)"><span style="font-weight:400">Regular</span><span style="font-weight:600">Semibold</span><span style="font-weight:700">Bold</span><span style="font-weight:800">Extra bold</span></p>
+        <p><a href="https://fonts.google.com/specimen/Sora">Get Sora from Google Fonts</a></p>
+      </div>
+      <div class="card">
+        <p class="muted small">Body text and buttons</p>
+        <h3 style="font-size:1.6rem;font-family:var(--naig-font-body)">Manrope</h3>
+        <p class="big" style="font-family:var(--naig-font-body);font-weight:600">Aa</p>
+        <p class="weights"><span style="font-weight:300">Light</span><span style="font-weight:400">Regular</span><span style="font-weight:600">Semibold</span><span style="font-weight:800">Extra bold</span></p>
+        <p><a href="https://fonts.google.com/specimen/Manrope">Get Manrope from Google Fonts</a></p>
+      </div>
+    </div>
+    <div class="card scale" style="margin-top:16px">
+      <p class="muted small">How they look together</p>
+      <p style="font-family:var(--naig-font-heading);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;letter-spacing:-0.035em;line-height:1.15">Unity through sport</p>
+      <p style="font-family:var(--naig-font-heading);font-size:1.4rem;font-weight:600">Registration is now open</p>
+      <p style="font-size:1.05rem">Athletes from every region across Canada and the United States come together for a week of competition, friendship and service. Registration, volunteering and support all live online.</p>
+      <p class="kicker" style="font-family:var(--naig-font-heading);font-weight:600;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--secondary);margin:0">Small label text</p>
+    </div>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="wrap">
+    <h2>Logo and favicon</h2>
+    <p class="lead">Right-click and save, or use the download links. Use these files rather than copies from old emails or screenshots.</p>
+    <div class="logos">
+      <div class="logo-tile"><div class="art"><img src="assets/logo-mark.png" alt="NAIG logo mark on white"></div><div class="meta"><strong>Logo mark</strong><p class="small muted">PNG, 1920 x 1080, white background</p><a class="btn outline" href="assets/logo-mark.png" download="naig-2027-logo-mark.png">Download PNG</a></div></div>
+      <div class="logo-tile"><div class="art navy"><img src="assets/favicon.png" alt="NAIG logo mark on navy, inside a white tile"></div><div class="meta"><strong>Square mark</strong><p class="small muted">PNG, 512 x 512. For app icons, social avatars and favicons</p><a class="btn outline" href="assets/favicon.png" download="naig-2027-mark-512.png">Download PNG</a></div></div>
+      <div class="logo-tile"><div class="art"><img src="assets/favicon.ico" alt="Browser tab icon" style="width:64px;height:64px;image-rendering:pixelated"></div><div class="meta"><strong>Browser icon</strong><p class="small muted">ICO with 16 and 32 pixel sizes, for website tabs</p><a class="btn outline" href="assets/favicon.ico" download="naig-2027-favicon.ico">Download ICO</a></div></div>
+    </div>
+    <div class="dodont">
+      <div class="card"><h3>Do</h3><ul><li>Leave space around the mark, at least a quarter of its width.</li><li>Put it on white or a light background, or inside a white tile on navy.</li><li>Keep it at least 32 pixels tall on screen.</li></ul></div>
+      <div class="card"><h3>Don't</h3><ul><li>Change its colours, stretch it or rotate it.</li><li>Place it directly on a busy photo or on red.</li><li>Redraw it or add effects such as shadows or outlines.</li></ul></div>
+    </div>
+    <p class="small muted" style="margin-top:12px">A vector (SVG) logo and a full wordmark lockup are not in the kit yet. Marketing can add them with a change request.</p>
+  </div>
+</section>
+
+<section id="examples">
+  <div class="wrap">
+    <h2>How it looks in the apps</h2>
+    <p class="lead">These examples use the same settings as the real apps, in light and dark mode.</p>
+    <div class="themes">
+      <div class="panel ">
+        <h3>Light mode</h3>
+        <div class="card">
+          <h3>Athlete registration</h3>
+          <p class="muted">Pick your sports and confirm your details.</p>
+          <div class="row"><button type="button" class="btn primary">Continue</button><button type="button" class="btn secondary">Register now</button><button type="button" class="btn outline">Save draft</button></div>
+        </div>
+        <div class="card">
+          <label class="field" for="email-light">Email address</label>
+          <input class="field" id="email-light" value="name@example.com">
+          <p class="hint">We'll send your confirmation here.</p>
+          <p class="err">This email is already registered.</p>
+        </div>
+        <div class="alert" style="background:var(--status-success-bg);color:var(--status-success-text);border-color:var(--status-success-border)"><strong>Payment received</strong>Your registration is confirmed.</div>
+        <div class="alert" style="background:var(--status-warning-bg);color:var(--status-warning-text);border-color:var(--status-warning-border)"><strong>Awaiting approval</strong>Your regional lead will review this within 3 days.</div>
+        <div class="alert" style="background:var(--status-info-bg);color:var(--status-info-text);border-color:var(--status-info-border)"><strong>Schedules published</strong>Check your sport page for times.</div>
+        <p class="row" style="margin:12px 0"><span class="pill" style="background:var(--status-success-bg);color:var(--status-success-text);border-color:var(--status-success-border)">Confirmed</span><span class="pill" style="background:var(--status-warning-bg);color:var(--status-warning-text);border-color:var(--status-warning-border)">Pending</span><span class="pill" style="background:var(--status-danger-bg);color:var(--status-danger-text);border-color:var(--status-danger-border)">Rejected</span><span class="pill" style="background:var(--status-info-bg);color:var(--status-info-text);border-color:var(--status-info-border)">In review</span><span class="pill" style="background:var(--status-neutral-bg);color:var(--status-neutral-text);border-color:var(--status-neutral-border)">Draft</span></p>
+        <div class="side">
+          <nav aria-label="Example sidebar"><div class="active">Dashboard</div><div class="hover">Registrations</div><div>Volunteers</div><div>Support</div></nav>
+          <div class="content"><strong>Sign-ups this week</strong><div class="bars" aria-hidden="true"><span style="height:45%;background:var(--chart-1)"></span><span style="height:70%;background:var(--chart-1)"></span><span style="height:55%;background:var(--chart-2)"></span><span style="height:90%;background:var(--chart-1)"></span><span style="height:65%;background:var(--chart-3)"></span></div></div>
+        </div>
+        <p style="margin:12px 0 0"><button type="button" class="btn destructive">Delete team</button></p>
+      </div>
+      <div class="panel dark">
+        <h3>Dark mode</h3>
+        <div class="card">
+          <h3>Athlete registration</h3>
+          <p class="muted">Pick your sports and confirm your details.</p>
+          <div class="row"><button type="button" class="btn primary">Continue</button><button type="button" class="btn secondary">Register now</button><button type="button" class="btn outline">Save draft</button></div>
+        </div>
+        <div class="card">
+          <label class="field" for="email-dark">Email address</label>
+          <input class="field" id="email-dark" value="name@example.com">
+          <p class="hint">We'll send your confirmation here.</p>
+          <p class="err">This email is already registered.</p>
+        </div>
+        <div class="alert" style="background:var(--status-success-bg);color:var(--status-success-text);border-color:var(--status-success-border)"><strong>Payment received</strong>Your registration is confirmed.</div>
+        <div class="alert" style="background:var(--status-warning-bg);color:var(--status-warning-text);border-color:var(--status-warning-border)"><strong>Awaiting approval</strong>Your regional lead will review this within 3 days.</div>
+        <div class="alert" style="background:var(--status-info-bg);color:var(--status-info-text);border-color:var(--status-info-border)"><strong>Schedules published</strong>Check your sport page for times.</div>
+        <p class="row" style="margin:12px 0"><span class="pill" style="background:var(--status-success-bg);color:var(--status-success-text);border-color:var(--status-success-border)">Confirmed</span><span class="pill" style="background:var(--status-warning-bg);color:var(--status-warning-text);border-color:var(--status-warning-border)">Pending</span><span class="pill" style="background:var(--status-danger-bg);color:var(--status-danger-text);border-color:var(--status-danger-border)">Rejected</span><span class="pill" style="background:var(--status-info-bg);color:var(--status-info-text);border-color:var(--status-info-border)">In review</span><span class="pill" style="background:var(--status-neutral-bg);color:var(--status-neutral-text);border-color:var(--status-neutral-border)">Draft</span></p>
+        <div class="side">
+          <nav aria-label="Example sidebar"><div class="active">Dashboard</div><div class="hover">Registrations</div><div>Volunteers</div><div>Support</div></nav>
+          <div class="content"><strong>Sign-ups this week</strong><div class="bars" aria-hidden="true"><span style="height:45%;background:var(--chart-1)"></span><span style="height:70%;background:var(--chart-1)"></span><span style="height:55%;background:var(--chart-2)"></span><span style="height:90%;background:var(--chart-1)"></span><span style="height:65%;background:var(--chart-3)"></span></div></div>
+        </div>
+        <p style="margin:12px 0 0"><button type="button" class="btn destructive">Delete team</button></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="email">
+  <div class="wrap">
+    <h2>Email</h2>
+    <p class="lead">Emails can't load our styles, so the apps copy the same colours into their email templates. Here is a sign-in email as people receive it.</p>
+    <div class="email-frame">
+      <div class="chrome"><strong>NAIG Ops Hub</strong> &lt;no-reply&gt; &middot; Your sign-in code</div>
+      <div style="background:#f2f0ee;padding:24px 12px;font-family:&#39;Manrope&#39;, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif;color:#1b2637">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;margin:0 auto;background:#ffffff;border-radius:12px;border-collapse:separate;min-width:0">
+          <tr><td style="background:#051e3d;border-radius:12px 12px 0 0;padding:20px 28px;border:0">
+            <div style="font-family:&#39;Sora&#39;, &#39;Segoe UI&#39;, Arial, sans-serif;font-size:22px;font-weight:800;line-height:1.1"><span style="color:#ffffff">NAIG</span><span style="color:#f797a4">&nbsp;2027</span></div>
+            <div style="margin-top:4px;font-size:12px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#f8f2e7">NAIG Ops Hub</div>
+          </td></tr>
+          <tr><td style="padding:24px 28px 28px;border:0">
+            <div style="font-family:&#39;Sora&#39;, &#39;Segoe UI&#39;, Arial, sans-serif;font-size:22px;font-weight:700;color:#0a3161;margin-bottom:10px">Your sign-in code</div>
+            <div style="font-size:15px;line-height:22px">Use this code to sign in to NAIG Ops Hub.</div>
+            <div style="text-align:center;padding:22px 0"><span style="display:inline-block;font-size:30px;font-weight:700;letter-spacing:8px;font-family:'Courier New',monospace;background:#f2f0ee;color:#0a3161;border:1px solid #e6e3e0;border-radius:8px;padding:12px 20px">482913</span></div>
+            <div style="font-size:13px;line-height:20px;color:#414f62">The code expires in 10 minutes. If you did not request it, you can ignore this email.</div>
+          </td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contrast">
+  <div class="wrap">
+    <h2>Can people read it?</h2>
+    <p class="lead">Every colour pairing is measured against the international accessibility standard (WCAG 2.2, level AA). Text needs a contrast of at least 4.5 to 1 with its background. Focus outlines and chart lines need 3 to 1. A change that fails cannot be merged.</p>
+    <div class="summary ok" role="status"><strong>All 58 checks pass.</strong> <span>Everything on this page is readable in light and dark mode.</span></div>
+    <div class="table-scroll"><table>
+      <thead><tr><th scope="col">Where</th><th scope="col">Needs</th><th scope="col">Light mode</th><th scope="col">Dark mode</th></tr></thead>
+      <tbody>
+      <tr><td>Body text on the page<br><span class="muted small"><code>--foreground</code> on <code>--background</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 14.6:1</td><td class="pass"><span class="badge">Pass</span> 16.7:1</td></tr>
+<tr><td>Text on cards<br><span class="muted small"><code>--card-foreground</code> on <code>--card</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 15.2:1</td><td class="pass"><span class="badge">Pass</span> 15.2:1</td></tr>
+<tr><td>Text in menus and popovers<br><span class="muted small"><code>--popover-foreground</code> on <code>--popover</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 15.2:1</td><td class="pass"><span class="badge">Pass</span> 15.2:1</td></tr>
+<tr><td>Label on primary buttons<br><span class="muted small"><code>--primary-foreground</code> on <code>--primary</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 12.9:1</td><td class="pass"><span class="badge">Pass</span> 7.5:1</td></tr>
+<tr><td>Links and primary text on the page<br><span class="muted small"><code>--primary</code> on <code>--background</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 12.4:1</td><td class="pass"><span class="badge">Pass</span> 8.4:1</td></tr>
+<tr><td>Links and primary text on cards<br><span class="muted small"><code>--primary</code> on <code>--card</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 12.9:1</td><td class="pass"><span class="badge">Pass</span> 7.7:1</td></tr>
+<tr><td>Label on red buttons<br><span class="muted small"><code>--secondary-foreground</code> on <code>--secondary</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 5.3:1</td><td class="pass"><span class="badge">Pass</span> 5.3:1</td></tr>
+<tr><td>Secondary text on the page<br><span class="muted small"><code>--muted-foreground</code> on <code>--background</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 8.0:1</td><td class="pass"><span class="badge">Pass</span> 9.1:1</td></tr>
+<tr><td>Secondary text on cards<br><span class="muted small"><code>--muted-foreground</code> on <code>--card</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 8.3:1</td><td class="pass"><span class="badge">Pass</span> 8.2:1</td></tr>
+<tr><td>Secondary text on muted panels<br><span class="muted small"><code>--muted-foreground</code> on <code>--muted</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 7.3:1</td><td class="pass"><span class="badge">Pass</span> 6.9:1</td></tr>
+<tr><td>Hovered menu item<br><span class="muted small"><code>--accent-foreground</code> on <code>--accent</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 13.4:1</td><td class="pass"><span class="badge">Pass</span> 11.8:1</td></tr>
+<tr><td>Label on destructive buttons<br><span class="muted small"><code>--destructive-foreground</code> on <code>--destructive</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 5.8:1</td><td class="pass"><span class="badge">Pass</span> 4.9:1</td></tr>
+<tr><td>Error text on the page<br><span class="muted small"><code>--destructive</code> on <code>--background</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 5.6:1</td><td class="pass"><span class="badge">Pass</span> 5.5:1</td></tr>
+<tr><td>Error text on cards<br><span class="muted small"><code>--destructive</code> on <code>--card</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 5.8:1</td><td class="pass"><span class="badge">Pass</span> 5.0:1</td></tr>
+<tr><td>Sidebar text<br><span class="muted small"><code>--sidebar-foreground</code> on <code>--sidebar</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 14.1:1</td><td class="pass"><span class="badge">Pass</span> 16.0:1</td></tr>
+<tr><td>Hovered sidebar item<br><span class="muted small"><code>--sidebar-accent-foreground</code> on <code>--sidebar-accent</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 9.0:1</td><td class="pass"><span class="badge">Pass</span> 11.9:1</td></tr>
+<tr><td>Active sidebar item<br><span class="muted small"><code>--sidebar-primary-foreground</code> on <code>--sidebar-primary</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 5.3:1</td><td class="pass"><span class="badge">Pass</span> 5.3:1</td></tr>
+<tr><td>Red accent text on navy bands<br><span class="muted small"><code>--naig-red-onprimary</code> on <code>--naig-blue</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 6.1:1</td><td class="pass"><span class="badge">Pass</span> 6.1:1</td></tr>
+<tr><td>Neutral status pill<br><span class="muted small"><code>--status-neutral-text</code> on <code>--status-neutral-bg</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 5.2:1</td><td class="pass"><span class="badge">Pass</span> 7.6:1</td></tr>
+<tr><td>Info status pill<br><span class="muted small"><code>--status-info-text</code> on <code>--status-info-bg</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 11.3:1</td><td class="pass"><span class="badge">Pass</span> 7.1:1</td></tr>
+<tr><td>Warning status pill<br><span class="muted small"><code>--status-warning-text</code> on <code>--status-warning-bg</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 10.5:1</td><td class="pass"><span class="badge">Pass</span> 10.3:1</td></tr>
+<tr><td>Success status pill<br><span class="muted small"><code>--status-success-text</code> on <code>--status-success-bg</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 4.5:1</td><td class="pass"><span class="badge">Pass</span> 7.9:1</td></tr>
+<tr><td>Danger status pill<br><span class="muted small"><code>--status-danger-text</code> on <code>--status-danger-bg</code></span></td><td class="muted">Text, 4.5:1</td><td class="pass"><span class="badge">Pass</span> 4.5:1</td><td class="pass"><span class="badge">Pass</span> 7.7:1</td></tr>
+<tr><td>Focus ring on the page<br><span class="muted small"><code>--ring</code> on <code>--background</code></span></td><td class="muted">Shapes, 3:1</td><td class="pass"><span class="badge">Pass</span> 12.4:1</td><td class="pass"><span class="badge">Pass</span> 8.4:1</td></tr>
+<tr><td>Focus ring on cards<br><span class="muted small"><code>--ring</code> on <code>--card</code></span></td><td class="muted">Shapes, 3:1</td><td class="pass"><span class="badge">Pass</span> 12.9:1</td><td class="pass"><span class="badge">Pass</span> 7.7:1</td></tr>
+<tr><td>Focus ring on muted panels<br><span class="muted small"><code>--ring</code> on <code>--muted</code></span></td><td class="muted">Shapes, 3:1</td><td class="pass"><span class="badge">Pass</span> 11.4:1</td><td class="pass"><span class="badge">Pass</span> 6.4:1</td></tr>
+<tr><td>Focus ring in the sidebar<br><span class="muted small"><code>--sidebar-ring</code> on <code>--sidebar</code></span></td><td class="muted">Shapes, 3:1</td><td class="pass"><span class="badge">Pass</span> 14.1:1</td><td class="pass"><span class="badge">Pass</span> 16.0:1</td></tr>
+<tr><td>Focus ring on a hovered sidebar item<br><span class="muted small"><code>--sidebar-ring</code> on <code>--sidebar-accent</code></span></td><td class="muted">Shapes, 3:1</td><td class="pass"><span class="badge">Pass</span> 9.0:1</td><td class="pass"><span class="badge">Pass</span> 11.9:1</td></tr>
+<tr><td>Third chart line on cards<br><span class="muted small"><code>--chart-line-3</code> on <code>--card</code></span></td><td class="muted">Shapes, 3:1</td><td class="pass"><span class="badge">Pass</span> 4.6:1</td><td class="pass"><span class="badge">Pass</span> 11.1:1</td></tr>
+<tr><td>Input border (decorative hairline in shadcn)<br><span class="muted small"><code>--input</code> on <code>--background</code></span></td><td class="muted">Not checked</td><td class="muted">1.2:1</td><td class="muted">1.5:1</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="change">
+  <div class="wrap">
+    <h2>Request a change</h2>
+    <p class="lead">You don't need to edit any files. Fill in a short form and a developer prepares the change for you to approve.</p>
+    <ol class="steps">
+      <li><h3>Fill in the form</h3><p>Say what to change, the current and new value (a hex code, a font name or an image), and why.</p><a class="btn secondary" href="https://github.com/AKYSBUSA/naig-brand/issues/new?template=brand-change.yml">Open the form</a></li>
+      <li><h3>Check the preview</h3><p>A developer opens a pull request with the change. It links to a preview of this page, plus the readability results.</p></li>
+      <li><h3>Approve</h3><p>A marketing owner and a developer approve the pull request on GitHub. If the readability checks fail, we pick a nearby shade together.</p></li>
+      <li><h3>It goes live</h3><p>After merging, this site updates within minutes. The websites and apps pick up the new version in their next update.</p></li>
+    </ol>
+    <p class="small muted">Need help, or not sure what to ask for? Open the form anyway and describe what you want; a developer will follow up. Full guide: <a href="https://github.com/AKYSBUSA/naig-brand/blob/main/BRAND.md">BRAND.md</a>.</p>
+  </div>
+</section>
+
+<section id="developers">
+  <div class="wrap">
+    <h2>For developers</h2>
+    <p>Install by git tag (no npm registry), then import the CSS and email constants. Details in the <a href="https://github.com/AKYSBUSA/naig-brand#readme">README</a>.</p>
+    <pre><code>"@akysbusa/naig-brand": "github:AKYSBUSA/naig-brand#v0.1.0"
+
+@import "@akysbusa/naig-brand/fonts.css";
+@import "tailwindcss";
+@import "@akysbusa/naig-brand/tokens.css";
+@import "@akysbusa/naig-brand/theme.css";</code></pre>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>NAIG 2027 brand, version 0.1.0. Source: <a href="https://github.com/AKYSBUSA/naig-brand">AKYSBUSA/naig-brand</a>. Status and chart colours use values from Radix Colors (MIT).</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    document.querySelectorAll('.copy').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var text = b.getAttribute('data-copy');
+        var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
+      });
+    });
+  })();
+</script>
+</body>
+</html>

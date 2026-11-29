@@ -1,7 +1,11 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+Releases are git tags (`vX.Y.Z`); apps install `github:AKYSBUSA/naig-brand#vX.Y.Z`. Nothing is published to npm.
+
+## 0.1.0 (not tagged yet)
 
 - First version. Brand baseline: the public site (naig-web) as of 2026-11-28: Deep Navy #0A3161, NAIG Red #D80621, Sand #F2E6D2, Sora and Manrope, 1rem radius, naig-web logo and favicon.
-- Outputs: tokens.css, theme.css (Tailwind v4), fonts.css, tokens-v3.css and tailwind-preset.cjs (Tailwind v3), email constants (JSON, JS, TS), resolved tokens.json, preview.html.
-- Checks: DTCG validation (Terrazzo), variable contract, WCAG AA contrast in light and dark, hex sync.
+- Outputs (committed in `dist/`): tokens.css, theme.css (Tailwind v4), fonts.css, tokens-v3.css and tailwind-preset.cjs (Tailwind v3), email constants (JSON, JS, TS), resolved tokens.json.
+- Brand site for marketing (`dist/site/`, GitHub Pages): colours, fonts, logo downloads, light and dark examples, sample email, contrast results, how to request a change.
+- Brand-change issue form and PR template.
+- Checks: DTCG validation (Terrazzo), variable contract, WCAG AA contrast in light and dark, hex sync, committed `dist/` matches a fresh build.
