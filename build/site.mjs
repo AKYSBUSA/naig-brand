@@ -392,7 +392,7 @@ export function renderSite({ resolved, contrast, email }) {
 
 <footer>
   <div class="wrap">
-    <p>NAIG 2027 brand, version ${esc(resolved.version)}. Source: <a href="${REPO}">AKYSBUSA/naig-brand</a>. Status and chart colours use values from Radix Colors (MIT).</p>
+    <p>NAIG 2027 brand, version ${esc(resolved.version)}. Source: <a href="${REPO}">AKYSBUSA/naig-brand</a>. Status colours use values from Radix Colors (MIT); chart colours are NAIG navy, red, sand and slate.</p>
   </div>
 </footer>
 
