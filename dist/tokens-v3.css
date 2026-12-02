@@ -12,14 +12,14 @@
   --chart-1: 213.1 81.3% 21%; /* brand.color.navy */
   --chart-2: 352.3 94.6% 43.5%; /* brand.color.red */
   --chart-3: 212.7 69.9% 33.9%; /* brand.color.navy-light */
-  --chart-4: 35 90% 55%;
-  --chart-5: 215 15% 45%;
-  --chart-line-3: 35.1 100% 33.5%;
-  --chart-series-1: 206.1 100% 50%;
-  --chart-series-2: 358.1 75.1% 59%;
-  --chart-series-3: 42.1 100% 62%;
-  --chart-series-4: 131.1 40.9% 46.5%;
-  --chart-series-5: 230.8 5.9% 57.1%;
+  --chart-4: 37.8 52.9% 40%;
+  --chart-5: 214.5 20.2% 32%; /* brand.color.slate */
+  --chart-line-3: 37.8 52.9% 40%;
+  --chart-series-1: 213.2 84.8% 12.9%; /* brand.color.navy-dark */
+  --chart-series-2: 212.7 69.9% 33.9%; /* brand.color.navy-light */
+  --chart-series-3: 213.3 40.1% 48.4%;
+  --chart-series-4: 213.9 39.9% 58.2%;
+  --chart-series-5: 214.5 20.2% 32%; /* brand.color.slate */
   --destructive: 352 90% 42%;
   --destructive-foreground: 0 0% 100%; /* brand.color.white */
   --foreground: 216.4 34.1% 16.1%; /* brand.color.ink */
@@ -87,10 +87,15 @@
   --card-foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */
   --chart-1: 213 85% 72%;
   --chart-2: 352 85.2% 55.1%; /* brand.color.red-light */
-  --chart-3: 35 90% 55%;
-  --chart-4: 264 70% 70%;
-  --chart-5: 0 75% 65%;
-  --chart-line-3: 46.4 100% 54.3%;
+  --chart-3: 214.5 48.5% 81%;
+  --chart-4: 39.8 55.6% 66.5%;
+  --chart-5: 214.6 16.5% 69%;
+  --chart-line-3: 39.8 55.6% 66.5%;
+  --chart-series-1: 214.5 48.5% 81%;
+  --chart-series-2: 214.6 52% 70.6%;
+  --chart-series-3: 214.9 49% 60.8%;
+  --chart-series-4: 213.9 38.7% 53.3%;
+  --chart-series-5: 214.6 16.5% 69%;
   --destructive: 0 84% 64%;
   --destructive-foreground: 213.2 84.8% 12.9%; /* brand.color.navy-dark */
   --foreground: 38.8 54.8% 93.9%; /* brand.color.sand-light */

@@ -88,38 +88,86 @@
       }
     },
     "chart-1": {
+      "$description": "Categories, first: light navy.",
       "$value": {
         "colorSpace": "hsl",
         "components": [213, 85, 72]
       }
     },
     "chart-2": {
+      "$description": "Categories, second: red-light.",
       "$value": "{brand.color.red-light}"
     },
     "chart-3": {
+      "$description": "Categories, third: pale navy.",
       "$value": {
-        "colorSpace": "hsl",
-        "components": [35, 90, 55]
+        "colorSpace": "srgb",
+        "components": [0.7176, 0.7961, 0.902],
+        "hex": "#b7cbe6"
       }
     },
     "chart-4": {
+      "$description": "Categories, fourth: light gold from sand.",
       "$value": {
-        "colorSpace": "hsl",
-        "components": [264, 70, 70]
+        "colorSpace": "srgb",
+        "components": [0.851, 0.7255, 0.4784],
+        "hex": "#d9b97a"
       }
     },
     "chart-5": {
+      "$description": "Categories, fifth: light slate.",
       "$value": {
-        "colorSpace": "hsl",
-        "components": [0, 75, 65]
+        "colorSpace": "srgb",
+        "components": [0.6392, 0.6824, 0.7412],
+        "hex": "#a3aebd"
+      }
+    },
+    "chart-series-1": {
+      "$description": "Ordered series, step 1 on dark cards.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.7176, 0.7961, 0.902],
+        "hex": "#b7cbe6"
+      }
+    },
+    "chart-series-2": {
+      "$description": "Ordered series, step 2 on dark cards.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.5529, 0.6824, 0.8588],
+        "hex": "#8daedb"
+      }
+    },
+    "chart-series-3": {
+      "$description": "Ordered series, step 3 on dark cards.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.4157, 0.5765, 0.8],
+        "hex": "#6a93cc"
+      }
+    },
+    "chart-series-4": {
+      "$description": "Ordered series, step 4 on dark cards.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.3529, 0.5098, 0.7137],
+        "hex": "#5a82b6"
+      }
+    },
+    "chart-series-5": {
+      "$description": "Ordered series, step 5 or 'other': light slate.",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.6392, 0.6824, 0.7412],
+        "hex": "#a3aebd"
       }
     },
     "chart-line-3": {
-      "$description": "Radix Colors amber 11 (dark) (MIT).",
+      "$description": "Third chart line on dark cards: light gold from sand.",
       "$value": {
         "colorSpace": "srgb",
-        "components": [1, 0.7922, 0.0863],
-        "hex": "#ffca16"
+        "components": [0.851, 0.7255, 0.4784],
+        "hex": "#d9b97a"
       }
     },
     "sidebar": {
